@@ -1,0 +1,29 @@
+
+ RUN  v4.0.18 E:/Taskbeacon/psyflow-web-rng116-publish
+
+ ✓ tests/unit/stim-bank.test.ts (2 tests) 4ms
+ ✓ tests/unit/task-settings.test.ts (2 tests) 7ms
+ ✓ tests/unit/block-unit.test.ts (3 tests) 10ms
+ ❯ ../H000125-alternative-uses-task/tests/parity.test.ts (0 test)
+ ✓ tests/unit/stage-plugin.test.ts (5 tests) 221ms
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  ../H000125-alternative-uses-task/tests/parity.test.ts [ ../H000125-alternative-uses-task/tests/parity.test.ts ]
+TypeError: The URL must be of scheme file
+ ❯ ../H000125-alternative-uses-task/tests/parity.test.ts:8:12
+      6| import {pendingOutcome,splitIdeas} from '../src/utils';
+      7| 
+      8| const root=fileURLToPath(new URL('../',import.meta.url));
+       |            ^
+      9| const source=path.resolve(root,'../T000125-alternative-uses-task');
+     10| const text=fs.readFileSync(`${root}/config/config.yaml`,'utf8');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  12 passed (12)
+   Start at  02:52:14
+   Duration  1.94s (transform 749ms, setup 0ms, import 838ms, tests 242ms, environment 5.67s)
+

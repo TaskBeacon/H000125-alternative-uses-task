@@ -1,0 +1,33 @@
+
+ RUN  v4.0.18 E:/Taskbeacon/psyflow-web-rng116-publish
+
+ ✓ tests/unit/stim-bank.test.ts (2 tests) 5ms
+ ✓ tests/unit/task-settings.test.ts (2 tests) 8ms
+ ✓ tests/unit/block-unit.test.ts (3 tests) 14ms
+ ✓ tests/unit/stage-plugin.test.ts (5 tests) 247ms
+ ❯ ../H000125-alternative-uses-task/tests/parity.test.ts (4 tests | 1 failed) 32ms
+     ✓ keeps identical full config,real trial plans and native schedule 3ms
+     ✓ preserves Chinese segmentation and all pending fields for blank/repeated/incomplete text 7ms
+     × real compiled finalizers never infer human scores from text or key hit 3ms
+     ✓ ships byte-identical offline coding and pure Python helpers 17ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  ../H000125-alternative-uses-task/tests/parity.test.ts > AUT canonical alignment > real compiled finalizers never infer human scores from text or key hit
+TypeError: (0 , __vite_ssr_import_1__.createFinalizeHelpers) is not a function
+ ❯ ../H000125-alternative-uses-task/tests/parity.test.ts:41:110
+     39|       const snapshot={trial_id:trial.trial_id,block_id:trial.block_id,…
+     40|         units:{generation:{response_text:text,hit:true}},trial_state:s…
+     41|       for(const finalize of trial.finalizers)finalize(snapshot,{getRed…
+       |                                                                                                              ^
+     42|       expect(state.coding_status).toBe('pending_human_review');
+     43|       for(const key of ['fluency','originality','flexibility','feasibi…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  1 failed | 15 passed (16)
+   Start at  02:47:15
+   Duration  2.22s (transform 742ms, setup 0ms, import 1.43s, tests 307ms, environment 6.42s)
+

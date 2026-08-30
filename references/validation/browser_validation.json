@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "synthetic_data": true,
+  "full_protocol": true,
+  "reduced_rows": 3,
+  "raw_rows": 11,
+  "unicode_backspace_and_enter": true,
+  "empty_buffer_reset": true,
+  "raw_json_csv_text_exact": true,
+  "canonical_pending_score_parity": true,
+  "offline_pack_rejects_unrated": true,
+  "measured_generation_seconds": [
+    120.00039999985695,
+    120.00139999985694,
+    120.00039999985695
+  ],
+  "note": "Real full120s browser windows; synthetic committed Unicode text,not OS IME or human pilot validation."
+}

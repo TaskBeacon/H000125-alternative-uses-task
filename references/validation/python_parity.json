@@ -1,0 +1,89 @@
+[
+  {
+    "text": "",
+    "ideas": [],
+    "outcome": {
+      "submitted_segment_count": 0,
+      "coding_status": "pending_human_review",
+      "fluency": null,
+      "originality": null,
+      "flexibility": null,
+      "feasibility": null
+    }
+  },
+  {
+    "text": "用途一；用途二；用途一",
+    "ideas": [
+      "用途一",
+      "用途二",
+      "用途一"
+    ],
+    "outcome": {
+      "submitted_segment_count": 3,
+      "coding_status": "pending_human_review",
+      "fluency": null,
+      "originality": null,
+      "flexibility": null,
+      "feasibility": null
+    }
+  },
+  {
+    "text": " ;； \n",
+    "ideas": [],
+    "outcome": {
+      "submitted_segment_count": 0,
+      "coding_status": "pending_human_review",
+      "fluency": null,
+      "originality": null,
+      "flexibility": null,
+      "feasibility": null
+    }
+  },
+  {
+    "text": "用途一\n用途二\r\n未写完",
+    "ideas": [
+      "用途一",
+      "用途二",
+      "未写完"
+    ],
+    "outcome": {
+      "submitted_segment_count": 3,
+      "coding_status": "pending_human_review",
+      "fluency": null,
+      "originality": null,
+      "flexibility": null,
+      "feasibility": null
+    }
+  },
+  {
+    "text": "压住纸张 ; 垫高花盆",
+    "ideas": [
+      "压住纸张",
+      "垫高花盆"
+    ],
+    "outcome": {
+      "submitted_segment_count": 2,
+      "coding_status": "pending_human_review",
+      "fluency": null,
+      "originality": null,
+      "flexibility": null,
+      "feasibility": null
+    }
+  },
+  {
+    "text": "花盆；鼓；花盆",
+    "ideas": [
+      "花盆",
+      "鼓",
+      "花盆"
+    ],
+    "outcome": {
+      "submitted_segment_count": 3,
+      "coding_status": "pending_human_review",
+      "fluency": null,
+      "originality": null,
+      "flexibility": null,
+      "feasibility": null
+    }
+  }
+]
