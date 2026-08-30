@@ -1,0 +1,25 @@
+{
+  "extends": "../../../psyflow-web-rng116-publish/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": "../../../psyflow-web-rng116-publish",
+    "paths": {
+      "psyflow-web": [
+        "./src/index.ts"
+      ],
+      "psyflow-web/*": [
+        "./src/*"
+      ]
+    },
+    "typeRoots": [
+      "../../../psyflow-web-rng116-publish/node_modules/@types"
+    ]
+  },
+  "include": [
+    "../../main.ts",
+    "../../src/**/*.ts",
+    "../../tests/**/*.ts",
+    "../../../psyflow-web-rng116-publish/src/index.ts",
+    "../../../psyflow-web-rng116-publish/node_modules/vitest/globals.d.ts"
+  ],
+  "exclude": []
+}

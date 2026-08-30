@@ -1,0 +1,3 @@
+../H000125-alternative-uses-task/tests/parity.test.ts(27,51): error TS18046: 'settings.object_names' is of type 'unknown'.
+../H000125-alternative-uses-task/tests/parity.test.ts(44,83): error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ generation: { response_text: string; hit: boolean; }; }'.
+  No index signature with a parameter of type 'string' was found on type '{ generation: { response_text: string; hit: boolean; }; }'.

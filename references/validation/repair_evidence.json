@@ -1,0 +1,129 @@
+{
+  "checked_at": "2026-08-30T19:49:38.274385+00:00",
+  "scope": "Continuation of stable final validation; test type annotations and validation artifacts only.",
+  "runtime_head": "62effb06c5a7a0f6b7bef7bb92ba7f8b1fd016ee",
+  "runtime_origin_main": "62effb06c5a7a0f6b7bef7bb92ba7f8b1fd016ee",
+  "canonical_head": "7edb263513863c81ac12358044873c7c30db6876",
+  "prior_web_head": "36a694987af86a96870f90e1aef27db9cf8ea97e",
+  "canonical_clean": true,
+  "runtime_protocol_plot_browser_unchanged": true,
+  "canonical_gate_report_status": "pass",
+  "canonical_gates": [
+    {
+      "name": "standard",
+      "returncode": 0
+    },
+    {
+      "name": "qa",
+      "returncode": 0
+    },
+    {
+      "name": "scripted_sim",
+      "returncode": 0
+    },
+    {
+      "name": "sampler_sim",
+      "returncode": 0
+    },
+    {
+      "name": "validate",
+      "returncode": 0
+    }
+  ],
+  "paired_artifact_hashes": {
+    "task_flow.png": {
+      "python_sha256": "a340150326571f7f38aa4d18eb77a7e5212b168248929af9009ea404a3509553",
+      "web_sha256": "a340150326571f7f38aa4d18eb77a7e5212b168248929af9009ea404a3509553"
+    },
+    "references/task_plot_brief.md": {
+      "python_sha256": "3fec0167fa5e3959f406f0e44eedffb9ea6c8366b87b4b45ee09451e4aa633b5",
+      "web_sha256": "3fec0167fa5e3959f406f0e44eedffb9ea6c8366b87b4b45ee09451e4aa633b5"
+    },
+    "references/task_plot_prompt.md": {
+      "python_sha256": "0a25e8439aee350522066c5e7a92a04c3ba5ddebaefdafb53b52b50572809ee1",
+      "web_sha256": "0a25e8439aee350522066c5e7a92a04c3ba5ddebaefdafb53b52b50572809ee1"
+    },
+    "references/task_plot_review.md": {
+      "python_sha256": "ff35086d93d926cff83eae6856fab577dfe8f125aa1f7bf77f83aeb491b1e364",
+      "web_sha256": "ff35086d93d926cff83eae6856fab577dfe8f125aa1f7bf77f83aeb491b1e364"
+    },
+    "references/task_plot_timeline_raw.png": {
+      "python_sha256": "184e57aa65cb70b65f197b451a34a05311ce3da9bb2d4acdb5dccca1cdfc48b1",
+      "web_sha256": "184e57aa65cb70b65f197b451a34a05311ce3da9bb2d4acdb5dccca1cdfc48b1"
+    },
+    "config/config.yaml": {
+      "python_sha256": "7ac74c9c6b465cf2445af1fdcd2f39a42cde9f9cf130bf9eac5d3e3bfb094c42",
+      "web_sha256": "7ac74c9c6b465cf2445af1fdcd2f39a42cde9f9cf130bf9eac5d3e3bfb094c42"
+    }
+  },
+  "visual_recheck": "PASS: existing final1536x1024 plot viewed; three concrete object rows, ready/120s generation/1s saved, clear labels, no overlap, schematic/shuffle notes and fixed branding. No regeneration.",
+  "scoped_tsc": {
+    "before_exit": 2,
+    "after_exit": 0,
+    "includes_task_source_and_tests": true,
+    "vitest_globals": true,
+    "config": "E:\\Taskbeacon\\H000125-alternative-uses-task\\references\\validation\\repair_scoped_config.json",
+    "archive_paths_valid": true
+  },
+  "global_tsc": {
+    "exit_code": 2,
+    "task_owned_errors": 0,
+    "other_errors": 14,
+    "ownership": "H076 direction plus13 unresolved Vitest imports in other H tests; no other tasks changed."
+  },
+  "tests": {
+    "vitest_passed": 16,
+    "vitest_files": 5,
+    "aut_tests": 4,
+    "core_tests": 12,
+    "coding_tests_passed": 6
+  },
+  "original_browser_validation": {
+    "status": "pass",
+    "synthetic_data": true,
+    "full_protocol": true,
+    "reduced_rows": 3,
+    "raw_rows": 11,
+    "unicode_backspace_and_enter": true,
+    "empty_buffer_reset": true,
+    "raw_json_csv_text_exact": true,
+    "canonical_pending_score_parity": true,
+    "offline_pack_rejects_unrated": true,
+    "measured_generation_seconds": [
+      120.00039999985695,
+      120.00139999985694,
+      120.00039999985695
+    ],
+    "note": "Real full120s browser windows; synthetic committed Unicode text,not OS IME or human pilot validation."
+  },
+  "browser_artifact_hashes": {
+    "browser_reduced.json": "5757f2abaf73edc94c98722a3b3b7dc05e81333f71c0fd8501d8a90830ad3d1b",
+    "browser_reduced.csv": "1c2fcc12228bf07786ea86ca2de61e3eecdef08a32b8183a740f799fa0c88992",
+    "browser_raw.jsonl": "54ded5d43c449c755517b2d1e5ceae9a825bac9004e6ecd3b0a38891039b11d7",
+    "browser_validation.json": "3495d33acf7ae10efbdff0fecc98cc115185baca1f0204157459720d701ad174",
+    "browser_instruction.jpg": "e843612bae5530290e2d25890244e0d46314d558622218516687d1645193e497",
+    "browser_typed.jpg": "ed8115a5f8c11e31d4eb35f692b537cdc2c38967d07f01a0ccf6da7606efe837"
+  },
+  "repeat_browser_or_build_or_plot": "Not required: no runtime or protocol changes; existing stable evidence audited.",
+  "shared_dirty_files_preserved": [
+    "M public/task-manifest.json",
+    " M src/generated/taskManifest.ts"
+  ],
+  "source_only": true,
+  "catalog": {
+    "conclusion": "success",
+    "createdAt": "2026-08-30T18:59:48Z",
+    "headSha": "576e372e8ca3f655e52c8922224b9a2564d6553b",
+    "status": "completed",
+    "updatedAt": "2026-08-30T19:10:22Z",
+    "url": "https://github.com/TaskBeacon/taskbeacon.github.io/actions/runs/33329611376"
+  },
+  "public_pairing": {
+    "checked_at": "2026-08-31T03:44:58.6025681+08:00",
+    "url": "https://taskbeacon.github.io/tasks/T000125-alternative-uses-task/",
+    "http_status": 200,
+    "canonical": true,
+    "companion": true,
+    "runner": true
+  }
+}

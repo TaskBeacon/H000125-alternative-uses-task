@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {parsePsyflowConfig,TaskSettings,StimBank} from 'psyflow-web';
+import {parsePsyflowConfig,TaskSettings,StimBank,type TrialSnapshot} from 'psyflow-web';
 import {buildTrials} from '../main';
 import {pendingOutcome,splitIdeas} from '../src/utils';
 
@@ -24,7 +24,7 @@ describe('AUT canonical alignment',()=>{
       expect(trial.units[1].response_cfg?.terminate_on_response).toBe(false);
       expect(trial.units[1].response_cfg?.keys).toEqual(['return']);
       expect(trial.units[2].duration).toBe(1);
-      expect(trial.trial_state?.object_name).toBe(settings.object_names[trial.condition]);
+      expect(trial.trial_state?.object_name).toBe((settings.object_names as Record<string,string>)[trial.condition]);
     }
   });
   it('preserves Chinese segmentation and all pending fields for blank/repeated/incomplete text',()=>{
@@ -38,7 +38,7 @@ describe('AUT canonical alignment',()=>{
     const trial=trials.find(t=>!t.exclude_from_reduced)!;
     for(const text of ['','用途一；用途一','未写完']){
       const state={...trial.trial_state};
-      const snapshot={trial_id:trial.trial_id,block_id:trial.block_id,trial_index:trial.trial_index,condition:trial.condition,
+      const snapshot:TrialSnapshot={trial_id:trial.trial_id,block_id:trial.block_id,trial_index:trial.trial_index,condition:trial.condition,
         units:{generation:{response_text:text,hit:true}},trial_state:state};
       for(const finalize of trial.finalizers)finalize(snapshot,{getReducedRows:()=>[],sumReducedField:()=>0},
         {setTrialState:(key,value)=>{state[key]=value;},getUnitState:(label,key)=>snapshot.units[label]?.[key]});

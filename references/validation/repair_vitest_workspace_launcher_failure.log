@@ -1,0 +1,21 @@
+
+ RUN  v4.0.18 E:/Taskbeacon
+
+ ❯ H000125-alternative-uses-task/tests/parity.test.ts (0 test)
+ ✓ psyflow-web-rng116-publish/tests/unit/stim-bank.test.ts (2 tests) 4ms
+ ✓ psyflow-web-rng116-publish/tests/unit/task-settings.test.ts (2 tests) 8ms
+ ✓ psyflow-web-rng116-publish/tests/unit/block-unit.test.ts (3 tests) 12ms
+ ✓ psyflow-web-rng116-publish/tests/unit/stage-plugin.test.ts (5 tests) 221ms
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  H000125-alternative-uses-task/tests/parity.test.ts [ H000125-alternative-uses-task/tests/parity.test.ts ]
+Error: Cannot find module '/H000125-alternative-uses-task/tests/parity.test.ts'
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  12 passed (12)
+   Start at  03:45:40
+   Duration  2.14s (transform 424ms, setup 0ms, import 860ms, tests 244ms, environment 6.46s)
+
